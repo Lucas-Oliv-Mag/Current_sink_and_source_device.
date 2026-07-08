@@ -1,0 +1,197 @@
+
+(kicad_symbol_lib (version 20211014) (generator kicad_symbol_editor)
+  (symbol "DMN6040SSS" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "U" (id 0) (at 10.16 7.62 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Value" "DMN6040SSS" (id 1) (at 10.16 5.08 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Footprint" "DMN6040SSS:DMN6040SSS" (id 2) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MF" "Diodes Zetex" (id 4) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Description" "\n                        \n                            Trans MOSFET N-CH 60V 5.5A 8-Pin SO T/R\n                        \n" (id 5) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Package" "None" (id 6) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Price" "None" (id 7) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "SnapEDA_Link" "https://www.snapeda.com/parts/DMN6040SSS/Diodes+Inc./view-part/?ref=snap" (id 8) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MP" "DMN6040SSS" (id 9) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Availability" "In Stock" (id 10) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Check_prices" "https://www.snapeda.com/parts/DMN6040SSS/Diodes+Inc./view-part/?ref=eda" (id 11) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (symbol "DMN6040SSS_0_0"
+      (rectangle (start 5.588 6.477) (end 6.096 8.001)
+        (stroke (width 0.1)) (fill (type outline))
+      )
+      (rectangle (start 5.588 4.318) (end 6.096 5.842)
+        (stroke (width 0.1)) (fill (type outline))
+      )
+      (rectangle (start 5.588 2.159) (end 6.096 3.683)
+        (stroke (width 0.1)) (fill (type outline))
+      )
+      (rectangle (start 8.382 5.842) (end 9.652 5.969)
+        (stroke (width 0.1)) (fill (type outline))
+      )
+      (polyline
+        (pts
+          (xy 6.096 5.08)
+          (xy 7.112 5.715)
+          (xy 7.112 4.445)
+          (xy 6.096 5.08)
+        )
+        (stroke (width 0.1016)) (fill (type outline))
+      )
+      (polyline
+        (pts
+          (xy 9.017 5.842)
+          (xy 9.652 4.826)
+          (xy 8.382 4.826)
+          (xy 9.017 5.842)
+        )
+        (stroke (width 0.1016)) (fill (type outline))
+      )
+      (polyline
+        (pts (xy 7.112 5.08) (xy 7.62 5.08)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 6.096 2.921) (xy 7.62 2.921)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 5.08 2.54) (xy 5.08 7.62)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 7.62 5.08) (xy 7.62 2.921)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 9.017 4.826) (xy 9.017 2.032)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 9.017 2.032) (xy 7.62 2.032)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 6.096 7.239) (xy 7.62 7.239)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 7.62 7.239) (xy 7.62 7.62)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 7.62 8.128) (xy 9.017 8.128)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 9.017 8.128) (xy 9.017 5.842)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 7.62 2.921) (xy 7.62 2.54)) (stroke (width 0.1524))
+      )
+      (rectangle (start 5.588 6.477) (end 6.096 8.001)
+        (stroke (width 0.1)) (fill (type outline))
+      )
+      (rectangle (start 5.588 4.318) (end 6.096 5.842)
+        (stroke (width 0.1)) (fill (type outline))
+      )
+      (rectangle (start 5.588 2.159) (end 6.096 3.683)
+        (stroke (width 0.1)) (fill (type outline))
+      )
+      (rectangle (start 8.382 5.842) (end 9.652 5.969)
+        (stroke (width 0.1)) (fill (type outline))
+      )
+      (polyline
+        (pts
+          (xy 6.096 5.08)
+          (xy 7.112 5.715)
+          (xy 7.112 4.445)
+          (xy 6.096 5.08)
+        )
+        (stroke (width 0.1016)) (fill (type outline))
+      )
+      (polyline
+        (pts
+          (xy 9.017 5.842)
+          (xy 9.652 4.826)
+          (xy 8.382 4.826)
+          (xy 9.017 5.842)
+        )
+        (stroke (width 0.1016)) (fill (type outline))
+      )
+      (pin passive line (at 7.62 10.16 270.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "5"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 7.62 10.16 270.0) (length 2.54) hide
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "6"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 7.62 10.16 270.0) (length 2.54) hide
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "7"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 7.62 10.16 270.0) (length 2.54) hide
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "8"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 7.62 0.0 90.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 7.62 0.0 90.0) (length 2.54) hide
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 7.62 0.0 90.0) (length 2.54) hide
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 2.54 2.54 0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+    )
+  )
+)
